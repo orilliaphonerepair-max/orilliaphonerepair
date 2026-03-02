@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Orillia Phone Repair</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: 'Inter', sans-serif;
+      background: #f5f5f5;
+      color: #111;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      padding: 40px 20px;
+      background: #1e293b;
+      color: #fff;
+      border-bottom: 3px solid #facc15;
+      position: relative;
+    }
+
+    header h1 {
+      margin: 5px 0;
+      font-weight: 900;
+      letter-spacing: 2px;
+      font-family: 'Orbitron', sans-serif;
+      font-size: 3.5em;
+      color: #facc15;
+      text-shadow: 0 4px 6px rgba(0,0,0,0.5);
+    }
+
+    header p {
+      margin-top: 5px;
+      font-size: 1.2em;
+      color: #fcd34d;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+      background: url('https://images.unsplash.com/photo-1510557880182-3c3c9a4f9c9b?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat;
+      position: relative;
+      color: #fff;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.5);
+    }
+
+    .hero > * {
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero h2 {
+      font-size: 2.8em;
+      margin-bottom: 10px;
+      color: #facc15;
+    }
+
+    .hero p {
+      font-size: 1.2em;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      background: #facc15;
+      color: #111;
+      padding: 16px 30px;
+      font-weight: 600;
+      border-radius: 12px;
+      text-decoration: none;
+      margin: 5px;
+      display: inline-block;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #fbbf24;
+      transform: translateY(-2px);
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+      gap: 25px;
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 20px;
+      text-align: center;
+      padding: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .card img {
+      width: 100%;
+      height: 140px;
+      object-fit: cover;
+      border-radius: 12px;
+      margin-bottom: 15px;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: #374151;
+    }
+
+    .contact {
+      text-align: center;
+      padding: 60px 20px;
+      max-width: 700px;
+      margin: 60px auto;
+    }
+
+    .contact input, .contact textarea {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border-radius: 10px;
+      border: 1px solid #d1d5db;
+      background: #f9fafb;
+      color: #111;
+      font-size: 1em;
+    }
+
+    .contact button {
+      width: 100%;
+      padding: 16px;
+      font-weight: 600;
+      border-radius: 12px;
+      border: none;
+      cursor: pointer;
+      background: #facc15;
+      color: #111;
+      transition: 0.3s;
+    }
+
+    .contact button:hover {
+      background: #fbbf24;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #1e293b;
+      color: #fcd34d;
+    }
+
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Orillia Phone Repair</h1>
+  <p>Fast • Affordable • Professional</p>
+</header>
+
+<section class="hero">
+  <h2>Premium Phone Repair Service</h2>
+  <p>We restore your device quickly with high-quality parts and expert care.</p>
+  <a class="btn" href="tel:2493597710">Call 249-359-7710</a>
+  <a class="btn" href="mailto:orilliaphonerepair@gmail.com">Email Us</a>
+</section>
+
+<section class="services">
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1580910051074-3eb694886505?q=80&w=800&auto=format&fit=crop" alt="Screen Repair">
+    <h3>📱 Screen Repair</h3>
+    <p>Crystal-clear replacements with fast turnaround.</p>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1603791440384-56cd371ee9a7?q=80&w=800&auto=format&fit=crop" alt="Battery Replacement">
+    <h3>🔋 Battery Replacement</h3>
+    <p>Long-lasting batteries installed professionally.</p>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?q=80&w=800&auto=format&fit=crop" alt="Water Damage Repair">
+    <h3>💧 Water Damage</h3>
+    <p>Advanced diagnostics and recovery solutions.</p>
+  </div>
+</section>
+
+<section class="contact">
+  <h2>Send Us a Message</h2>
+  <form id="contactForm">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+    <button type="submit">Send Message</button>
+    <div class="contact-success">Thank you! Your message has been sent.</div>
+  </form>
+</section>
+
+<footer>
+  <p>📞 249-359-7710 | ✉️ orilliaphonerepair@gmail.com</p>
+  <p>© 2026 Orillia Phone Repair • All Rights Reserved</p>
+</footer>
+
+<script>
+  const form = document.getElementById('contactForm');
+  const successMsg = document.querySelector('.contact-success');
+
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    successMsg.style.display = 'block';
+    form.reset();
+  });
+</script>
+
+</body>
+</html>
